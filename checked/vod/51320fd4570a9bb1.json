@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_51320fd4570a9bb1",
+      "name": "快车｜采集",
+      "type": 1,
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  ]
+}
