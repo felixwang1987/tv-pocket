@@ -1,4 +1,10 @@
 普通直播,#genre#
+浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+电影犯罪片,http://live.metshop.top/huya/11352974?cdn=alicdn
+晋江电视台,http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
+苍南新闻综合,https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+舒兰新闻,http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
+2026-12-10 06:14:23,https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
 Arthur (PBS) 24/7,https://wurlbrklynmedia.global.transmit.live/hls/6915065a7a6c288de3a8a66b/v1/brklynmedia_pbskids_1/lg_ca/latest/main/hls/playlist.m3u8
 Dangal TV KB,https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 Wayanad Vision Movies KB,https://online.wayanadvision.in/hls/wvmovies.m3u8
@@ -7,10 +13,16 @@ ETV Beats KB,https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c
 R Plus Gold KB,https://stream.ottlive.co.in/rplusgold/index.m3u8
 Ananda TV KB,https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 Matribhumi TV KB,http://live.playmax.live/matribhumi/index.m3u8
-靖宇综合,http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
+非洲野狗家族,http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/2e64ec647a314b74b27ebc7f6bb985f2/1200.m3u8
 「中」孟庭苇-雾里看花,http://bizcommon.alicdn.com/l2nDqpMmn6DGHnWzZQA/fi3PjAgsnTjwzAvSboT%40%40hd.m3u8
-AlbKanale Music TV Ⓢ,https://albportal.net/albkanalemusic.m3u8
+Orler Tv,https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
+AsianBox,https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
+Kurir TV,https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/stream/O68x4o8g/720p/720p.m3u8
+Mozi+ Ⓖ,http://141.94.193.53:80/Mozi+_HD/index.m3u8
+News 24 Ⓢ,https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 Andorra TV,https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
++Perfil,https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
+9Go! Ⓖ,https://i.mjh.nz/.r/go-nsw.m3u8
 oe24,https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
 RTV,http://iptv.rtv-ooe.at/stream.m3u8
 Tirol TV Ⓖ,https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
@@ -18,41 +30,41 @@ R9,https://ms01.w24.at/R9/smil:liveeventR9.smil/playlist.m3u8
 中視HD,https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 Bloomberg News,https://cc.qquu.bid/nas2-hotel/stream/live1066.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 CCTV第一剧场,https://mursor.ottiptv.cc/mcp/dyjc.m3u8?userid=625559087&sign=b907aef75d37a3980a357a521c002ef38367d743788c3764872b57640249dc4c3ffabba9ff4a428b664bcaf7899d82e742aad9a906cbc630b8892505c49e8001ef905beac76b85cb0869c9&auth_token=b53cabde7cf057c80eee65d5c77f0978
-CCTV5+ [高清1080p],https://m.061899.xyz/mg/cctv5p
+广东卫视 [高清720p],https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 HOY TV,http://r.jdshipin.com/sFw4S
 有線新聞台,http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
 翡翠台,http://r.jdshipin.com/qrfbg
 無綫新聞台,http://r.jdshipin.com/CkuBd
 明珠台,https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
-978 that's ROCK,https://amg01076-lightning-amg01076c3-lg-it-10366.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-nowrock-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
-Giornale Radio Tv,https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
-220 Alta Tensione,https://c8069e1e41d04027a6c1ebfcdfe920a1.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-it_AltaTensione/playlist.m3u8
-History TV18 HD Hindi........59,https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8
-ISLAM বাংলা,https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/tracks-v1a1/mono.m3u8
-Ekattor HD,https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
-AXN Movies,http://line.tv4k.top:80/play/live.php?mac=00:1A:79:A4:9E:A1&stream=895857&extension=ts&play_token=Vf0RSKZjiq
+987 Bloomberg TV+,https://46f778b3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctaXRfQmxvb21iZXJnVFZQbHVzX0hMUw/playlist.m3u8
+Italia 2 Tv,https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
+Tele Liguria Sud,https://64b16f23efbee.streamlock.net/teleliguriasud/teleliguriasud/playlist.m3u8
 Aaj Tak HD,https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
 Jungle Book......53,https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 Sangeet Bangla,https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/tracks-v1a1/mono.m3u8
 Channel 9 HD,https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8
-兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
+Duronto TV,https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
+Ekhon TV,http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/index.m3u8
+Shubh Cinema TV,https://fta.ektv.in/live/49/49_0.m3u8
+Thikana TV,https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
+Network Payyanur,https://live.skystream.in/live/networkpayyanur/index.m3u8
+Willow Extra,http://27.124.71.27/Willow_Extra/index.m3u8
 News9Live KB,https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
 Sandesh News KB,https://stream.ottlive.co.in/sandeshnews/index.m3u8
 CNBC TV18 KB,https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
 Media9 KB,https://media9news.akamaized.net/media9/hls/media9tv.m3u8
 Agro TV,https://restr2.bgtv.bg/agro/hls/agro.m3u8
-飞碟之谜01,https://hls.cntv.lxdns.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
-人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-桦甸,http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
+珲春新闻,http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 磐石,http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
-东丰综合,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
-France 24 Español,https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
-Alagoa | Altura,https://video-auth1.iol.pt/beachcam/bcalagoa/playlist.m3u8
---Live(FOOTBALL)--,https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
-FIFA+ (720p),https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
-Strongman Champions League (720p),https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
-RACER International,https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetworkint-sportstribalemea/playlist.m3u8
+飞碟之谜01,https://hls.cntv.lxdns.com/asp/hls/2000/0303000a/3/default/f0a47e155d32450daa1d36a04fd7d262/2000.m3u8
+双辽综合,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
+春晚2025,https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
+ACI Sport TV (1080p),https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+FITE 24/7 (1080p),https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
+Monterrico TV (1080p) [Not 24/7],https://www.opencaster.com/resources/hls_stream/hipodromojcp2.m3u8
+Lucha Plus,https://amg17334-amg17334c1-freelivesports-emea-7386.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17334-luchalibrefast-luchalibre-freelivesportsemea/playlist.m3u8
+Strongman Champions League,https://3f4b9dde8740443b9b90459fc7b67cdd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_StrongmanChampionsLeague/playlist.m3u8?ads.wurl_channel=1102&ads.wurl_name=StrongmanChampionsLeague&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 ┃AL┃ Hovering Blade,http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=870823.mp4&play_token=aHn0uaJcHn&type=movie
@@ -60,46 +72,36 @@ CGTN西语,https://0472.org/hls/cgtnx.m3u8
 ┃AL┃ Return to Seoul,http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754986.mp4&play_token=4jl2ui4W1Q&type=movie
 ┃AL┃ Eye for an Eye,http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=674984.mp4&play_token=mE0CkEi3Hn&type=movie
 ┃AL┃ Lop Nor Tomb,http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=620008.mp4&play_token=ddKwxqquz9&type=movie
-Fox Business Network,https://tvsen6.aynaott.com/foxbusiness/index.m3u8
-四平青年喋血曼谷,https://mursor.ottiptv.cc/yy/1382749950
-村里来了个洋媳妇,https://mursor.ottiptv.cc/yy/1354936181
-【新三国】日版,https://mursor.ottiptv.cc/yy/1382851457
-速度与激情系列！-精彩大片,https://mursor.ottiptv.cc/yy/1382736911
-一代经典电影，我很快乐,https://mursor.ottiptv.cc/yy/1354932420
-马永贞,https://mursor.ottiptv.cc/yy/1382736866
+4K60PSDR-H264-AAC测试,https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
+4K60PHLG-HEVC-EAC3测试,https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
 浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 CGTN英语,https://0472.org/hls/cgtn.m3u8
-Animax 亚洲(中国台湾),https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-新加坡8频道,https://cdn.qd.je/163189/ch8
 浙江国际频道,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 好消息电视,https://live.streamingfast.net/osmflivech1.m3u8
 浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 Real Madrid TV,https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 TVG,https://crtvg-europa.flumotion.cloud/playlist.m3u8
 Canal Extremadura,https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
+Hindi Movie Classic 24,https://vods2.aynaott.com/hindimovies/index.m3u8
+Sports First TV,https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
+WOF 1,https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
+ABN,https://mediaserver.abnvideos.com/streams/abnurdu.m3u8
+Deepto TV,https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
 Al Jazeera,https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
 CityNews Toronto,https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 1199 - CTVN AKD Plus,https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 1921 - City TV Channel 3/41,https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
 Paravisión,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8
 Telefuturo,https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
-Sky News Weather,https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
-Xtrem Sports,https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-Goal TV,https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-NFL Network,https://tvsen6.aynaott.com/nfl/index.m3u8?e=1784102521&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=b788fb69852f06155761f8a22c9676c4
-il61,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
-Radio Monte Kronio Tv (R.M.K.),https://648026e87a75e.streamlock.net/rmktv/rmktv/playlist.m3u8
-Tele Foggia,https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
-Televallo Trapani,https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8
-TV 2000,https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
-Antenna 2 Bergamo,https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
-956 Stingray Greatest Hits,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992431&ads.xumo_streamId=99992431&ads.channelId=99992431&ads.ad_tag_id=15713&ads.csid=lgchannels_it_stingraygreatesthits_ssai&ads.channelName=stingraygreatesthits_it&ads.xumo_contentName=StingrayGreatestHits&ads.xumo_contentId=1857&ads.xumo_providerName=StingrayGreatestHits&ads.xumo_providerId=1857&ads.content_category=IAB1-6&ads.content_genre=music&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
-994 3BMeteo Channel,https://amg22086-ixmedia-amg22086c1-lg-it-8336.playouts.now.amagi.tv/playlist/amg22086-ixmedia-3bmeteo-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
-324 Soap Turco,https://2168330f7c4a40e9b716867989ecdcaf.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-it_SoapTurco/playlist.m3u8
-SuperSIX,https://5f22d76e220e1.streamlock.net/supersixnew/supersixnew/playlist.m3u8
-XITE Hits,https://xite-hitsuk-lg.amagi.tv/playlist.m3u8
-Esperia TV,http://wms.shared.streamshow.it/esperiatv/esperiatv/chunklist_w1096393748.m3u8
-Sony One Film divertenti,https://d2lsjs0kluheol.cloudfront.net/playlist_1.m3u8
+Reggio Tv,https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
+Tele Mistretta,https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
+965 Stingray Exitos del Momento,https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992429&ads.xumo_streamId=99992429&ads.channelId=99992429&ads.ad_tag_id=15714&ads.csid=lgchannels_it_stingraylatinpop_ssai&ads.channelName=stingraylatinpop_es&ads.xumo_contentName=StingrayExitosdelMomento&ads.xumo_contentId=3196&ads.xumo_providerName=StingrayExitosdelMomento&ads.xumo_providerId=3196&ads.content_category=IAB1-6&ads.content_genre=music&ads.content_language=es&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+206 Sony One | Film d’azione,https://a28a692c016c4af79ab371df5054a0be.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-823-IT-SONYONEFILMDAZIONE-LG_IT/playlist.m3u8
+243 Cine Paura,https://amg02512-amg02512c7-lg-it-8921.playouts.now.amagi.tv/playlist/amg02512-nexodigital-cinepaura-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
+664 wedo big stories,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00735-videosolutionsa-wedobigstories-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]
+803 Fiery Priest,https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=fierypriest_sbs&channel_id=newid_167&mpf=074325d4-39af1962-72e7f1d2&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=432a7670-61d23549-11b4dfa6-16a2afe5&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
+Studiopiù 60/70/80,https://5a1178b42cc03.streamlock.net/607080stream/607080stream/playlist.m3u8
+CAR CITY ADVENTURES,https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_content_language=it&ads.rakuten_market=it&ads.xumo_channelId=88883094
 小瑞,http://xcrejtnwehla.korey0sh1.com/live/cx_387945.flv?wsSecret=59e612fe36b3934086224ab5ce58e65c&wsTime=1796752164
 姐姐。,http://xbo.xn--kcrp02i.com/live/cx_16477.flv?wsSecret=4ebe175aa4bc16db7b53655d0980b3bb&wsTime=1796759834
 偶遇很骚,http://xbo.xn--kcrp02i.com/live/cx_16951.flv?wsSecret=060059190e05582b5e853aeea3187104&wsTime=1796760074
@@ -107,19 +109,15 @@ Sony One Film divertenti,https://d2lsjs0kluheol.cloudfront.net/playlist_1.m3u8
 天生野长生命课程(上),http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/95839705cfdc471aa67a09b7cfd6f52d/1200.m3u8
 黑猩猩的丛林法则,http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/05ff5278105445e1a9d5651372faf47e/1200.m3u8
 ViuTV,http://r.jdshipin.com/vSJvl
+Strongman Champions League (720p),https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+Tele Foggia,https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
 英国赛车,https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 MH One Music,https://livestream.jswk.online/playlisttest/live/playlist.m3u8
 19,https://8bb88.cdnedge.live/file/avple-images/hls/61b46ef1f91a1b0eecb6e532/playlist.m3u8
 民视新闻,https://hami.gxdx.org/hami/1533.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 欧阳俊《黑夜里多情人在哭泣》伤感车载DJ版加炫舞背景 让人心醉,https://vd2.bdstatic.com/mda-ke6mkvv6eqinmfup/sc/mda-ke6mkvv6eqinmfup.mp4
-浙江经济,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-CCTV-1,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
-Vod289,https://vod.mycamtv.net/289.m3u8
-Vod2194,https://vod.mycamtv.net/2194.m3u8
-Vod1209,https://vod.mycamtv.net/1209.m3u8
-😃8传媒03,https://e2fa6.cdnedge.live/file/avple-images/hls/62e68e970727f630f978989d/playlist.m3u8
-Carib 072410-435 神崎るな カリビアンキューティー Vol.14,https://vip1.slbfsl.com/20220818/WZxDkttg/index.m3u8
+Anhui TV (1080p),https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 CCTV老故事,http://t.061899.xyz/tl/tl.php?id=lgs
 海南卫视,http://t.061899.xyz/tl/tl.php?id=hinws
 CCTV-12,https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv12_mhd.m3u8?auth_key=1796814000-1-ba415566ff64fdd37615096935e6cca676d6bfcc5c5a211083b7d9bd3f94c892-362c22156814bce52da9583736c45091
@@ -130,16 +128,9 @@ CCTV-7,https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv7_mhd.m3u
 CCTV-9,https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv9_mhd.m3u8?auth_key=1796814000-1-ba415566ff64fdd37615096935e6cca676d6bfcc5c5a211083b7d9bd3f94c892-c5640f8a31e8e86469c2227337b9bf63
 CNA,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-DBMTV HD Digital Black Music HD,https://dbmtv.vedge.infomaniak.com/livecast/ik:dbmtv/manifest.m3u8
-PTV Puissance TV,https://puissancetelevision.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
-RHT Radio Haute Tension Guadeloupe,https://livehautetension.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
-Canal Alpha NE FHD,https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/manifest.m3u8
-tvm3 HD,https://tvm3.vedge.infomaniak.com/livecast/ik:tvm3/manifest.m3u8
 Fashion TV HD,https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-滦平新闻,http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-CGTN纪录,https://0472.org/hls/cgtnd.m3u8
-支持作者,https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
-玄幻电影,https://live.metshop.top/huya/11342414
+倚天屠龙记,https://live.metshop.top/huya/23734246
+浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 有线新闻,http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 WION (1080p),http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8
 Bloomberg TV Asia (720p),https://bloomberg.com/media-manifest/streams/asia.m3u8
@@ -147,17 +138,20 @@ Friends TV (1080p),https://server.playontv.in/friendstv/index.m3u8
 Lingkar TV,https://lingkartv.my.id/hls/lingkartv.m3u8
 Peer TV South Tyrol (1280p),https://iptv.peer.biz/live/peertv-en.m3u8
 Santvani Channel (720p),https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8
-苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-永昌综合,https://play.kankanlive.com/live/1652755738635915.m3u8
-河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
-CCTV10,https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200-4000
-France 24 Français,https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
-Tennis Channel International,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
-CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
+湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+Big Buck Bunny,https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+Tears of Steel,https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+Apple BipBop,https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+春晚2024,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+内蒙古卫视,https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+宜昌三峡旅游生活频道,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+广东电视美洲台,https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 发现中国,https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
-SAT 7 TÜRK,https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
+TRT1,https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 伤感DJ串烧为爱流泪,https://vd3.bdstatic.com/mda-nci8jqpzeyqkhdxe/720p/h264_delogo/1647670097763149460/mda-nci8jqpzeyqkhdxe.mp4
 动物世界,http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/71d7dce230b74c1b9e35b41e837ffc5f/1200.m3u8
+ZOOMOO,https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8
 KidsFlix,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 Right Now TV,https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8
 ＃10073,https://vod.mycamtv.net/10073.m3u8
@@ -166,33 +160,16 @@ Right Now TV,https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightn
 ＃2637,https://vod.mycamtv.net/2637.m3u8
 ＃5124,https://vod.mycamtv.net/5124.m3u8
 ＃7598,https://vod.mycamtv.net/7598.m3u8
-今夜回望dj,https://vd2.bdstatic.com/mda-mkv7cbzq5xdtf9ms/sc/cae_h264/1638478442002383579/mda-mkv7cbzq5xdtf9ms.mp4
-冷静与柔情,http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/554c1b879dc646d4ab188dfd58a0f02f/1200.m3u8
 庆元新闻综合,http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 象山综合,http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39
 电影梁家辉,http://live.metshop.top/huya/11342429?cdn=alicdn
 Hebei TV (2160p),https://event.pull.hebtv.com/live/live101.m3u8
-Folk TV,https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
-Matribhumi TV,http://27.124.71.27/T-Sports/index.m3u8
-Bonches Latinos TV,https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
 送给未来的你,https://vd2.bdstatic.com/mda-ma0st3ncw6i2yerr/v1-cae/sc/mda-ma0st3ncw6i2yerr.mp4
 成人直播_9317,#genre#
 AdultIPTV.net Latina,http://cdn.adultiptv.net/latina.m3u8
-Vod1974,https://vod.mycamtv.net/1974.m3u8
-Vod1272,https://vod.mycamtv.net/1272.m3u8
-100,https://d862cp.cdnedge.live/file/avple-images/hls/6295761e180f8c65c7d908ac/playlist.m3u8
-21,https://d862cp.cdnedge.live/file/avple-images/hls/62a496f094b044303b9622cd/playlist.m3u8
-🍿11传媒66,https://q2cyl71.cdnedge.live/file/avple-asserts/hls/637ec9fd524fee21a2ec2581/playlist.m3u8
-Vod1073,https://vod.mycamtv.net/1073.m3u8
-🦈8传媒54,https://zo392.cdnedge.live/file/avple-images/hls/62ea88e91a22462b0d2693cb/playlist.m3u8
-🦈8传媒19,https://zo392.cdnedge.live/file/avple-images/hls/62ec14fd5049f024f6e44968/playlist.m3u8
-🦈8传媒44,https://10j99.cdnedge.live/file/avple-images/hls/62ebffe65049f024f6e44966/playlist.m3u8
-🦈8传媒08,https://zo392.cdnedge.live/file/avple-images/hls/62ede980afca094a62fd4d4a/playlist.m3u8
-🦈8传媒23,https://u89ey.cdnedge.live/file/avple-images/hls/62ec0a821eba2a19acd4b27c/playlist.m3u8
-🦈8传媒05,https://8bb88.cdnedge.live/file/avple-images/hls/62ede980afca094a62fd4d4b/playlist.m3u8
-Vod202,https://vod.mycamtv.net/202.m3u8
-Vod1022,https://vod.mycamtv.net/1022.m3u8
-Vod2972,https://vod.mycamtv.net/2972.m3u8
-Vod322,https://vod.mycamtv.net/322.m3u8
-Vod1988,https://vod.mycamtv.net/1988.m3u8
-Vod1314,https://vod.mycamtv.net/1314.m3u8
+🌱12传媒05,https://1xp601.cdnedge.live/file/avple-asserts/hls/63a441faf5106707592b79a3/playlist.m3u8
+Vod142,https://vod.mycamtv.net/142.m3u8
+195,https://8bb88.cdnedge.live/file/avple-images/hls/6280d34eef039d550798916c/playlist.m3u8
+15,https://d862cp.cdnedge.live/file/avple-images/hls/62a5a56594b044303b9622d2/playlist.m3u8
+Vod1595,https://vod.mycamtv.net/1595.m3u8
+06,https://u89ey.cdnedge.live/file/avple-images/hls/628f8453531f007e5ba30afe/playlist.m3u8
