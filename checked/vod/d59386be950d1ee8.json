@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_d59386be950d1ee8",
+      "name": "360zyzz资源新",
+      "type": 1,
+      "api": "http://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_efbc564c28f2a017",
+      "name": "红牛资源·hnm3u8",
+      "type": 1,
+      "api": "https://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
