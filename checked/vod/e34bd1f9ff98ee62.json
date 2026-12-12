@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_e34bd1f9ff98ee62",
+      "name": "猫眼B┃采集",
+      "type": 1,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
