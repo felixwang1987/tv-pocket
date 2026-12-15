@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "pocket_e34bd1f9ff98ee62",
-      "name": "猫眼B┃采集",
+      "name": "猫眼B┃（需翻墙）",
       "type": 1,
       "api": "https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8",
       "searchable": 1,
