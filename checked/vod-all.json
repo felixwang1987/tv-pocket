@@ -10,15 +10,6 @@
       "filterable": 0
     },
     {
-      "key": "pocket_c877822c317a95d1",
-      "name": "360资源",
-      "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod/from/360m3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "pocket_396efaea5f7ac5a2",
       "name": "360资源",
       "type": 1,
@@ -29,9 +20,18 @@
     },
     {
       "key": "pocket_84e8ae98e25aa061",
-      "name": "[137ms|zy] 🍏360",
+      "name": "360资源ZZ",
       "type": 1,
       "api": "https://360zyzz.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "pocket_ffb12753653057e9",
+      "name": "cms_jinying",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -46,37 +46,19 @@
       "filterable": 0
     },
     {
-      "key": "pocket_5ffb6e9a093b753f",
-      "name": "墨斗|点播",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "pocket_ffb12753653057e9",
-      "name": "宝盒|金鹰┃资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "pocket_c732045a4d3583f3",
-      "name": "爱坤🌀采集",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "pocket_af8e085c7f2740c4",
       "name": "红牛",
       "type": 1,
       "api": "https://hongniuzy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "pocket_790172e095caf7cc",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -118,15 +100,6 @@
       "filterable": 0
     },
     {
-      "key": "pocket_790172e095caf7cc",
-      "name": "红牛资源(切)",
-      "type": 1,
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "pocket_efbc564c28f2a017",
       "name": "红牛资源·hnm3u8",
       "type": 1,
@@ -154,15 +127,6 @@
       "filterable": 0
     },
     {
-      "key": "pocket_8d82ffa7f9899260",
-      "name": "金鹰 | 采集",
-      "type": 1,
-      "api": "https://jyzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "pocket_2ab551edbf366199",
       "name": "金鹰云播·jinyingm3u8",
       "type": 1,
@@ -181,19 +145,19 @@
       "filterable": 0
     },
     {
-      "key": "pocket_dc8117e31fb7a90e",
+      "key": "pocket_819368e45bcba7ad",
       "name": "金鹰资源",
       "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "api": "http://jyzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "pocket_819368e45bcba7ad",
+      "key": "pocket_dc8117e31fb7a90e",
       "name": "金鹰资源",
       "type": 1,
-      "api": "http://jyzyapi.com/api.php/provide/vod",
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -217,6 +181,15 @@
       "filterable": 0
     },
     {
+      "key": "pocket_5ffb6e9a093b753f",
+      "name": "魔都资源",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "pocket_406dadf6af626fed",
       "name": "🎬红牛资源┃超清极速",
       "type": 1,
@@ -226,19 +199,10 @@
       "filterable": 0
     },
     {
-      "key": "pocket_10ee9009c31aca81",
-      "name": "🐓┃爱坤┃资源",
+      "key": "pocket_8d82ffa7f9899260",
+      "name": "🦅 金鹰",
       "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "pocket_3c1204193dd947c7",
-      "name": "💥丨爱看2k丨微广",
-      "type": 1,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
+      "api": "https://jyzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -271,15 +235,6 @@
       "filterable": 0
     },
     {
-      "key": "pocket_361de0f46352c47d",
-      "name": "茅台资源",
-      "type": 1,
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
-    },
-    {
       "key": "pocket_845e5ba10d71c5d4",
       "name": "茅台资源",
       "type": 1,
@@ -295,6 +250,33 @@
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/josn",
       "searchable": 0,
       "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "pocket_361de0f46352c47d",
+      "name": "🍀茅台资源",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "pocket_c877822c317a95d1",
+      "name": "360资源",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/from/360m3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "pocket_827db570d348ff49",
+      "name": "🍀┃非凡┃资源",
+      "type": 1,
+      "api": "http://ffzy5.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     }
   ]
