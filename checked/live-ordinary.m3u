@@ -30,10 +30,8 @@ http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94
 http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
 #EXTINF:-1 group-title="普通直播",2026-12-24 00:09:18
 https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
-#EXTINF:-1 group-title="普通直播",Get TV
-https://53b950eaf1ae4b1aaabf8f402d7a372a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1074-GETTV-LG_US/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",CTV Laughs (Canada)
-https://amg00089-bellmedia-amg00089c10-lg-ca-3225.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-ctvlaughs-lgca/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Bloomberg Originals
+https://www.bloomberg.com/media-manifest/streams/qt.m3u8
 #EXTINF:-1 group-title="普通直播",Kairali We KB
 https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
 #EXTINF:-1 group-title="普通直播",V6 News KB
@@ -48,58 +46,42 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",NAN TV KB
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Астрахан 24
-https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Ora News
-https://live1.mediadesk.al/oranews.m3u8
-#EXTINF:-1 group-title="普通直播",Syri
-https://stream.syritv.al/live/syritv/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",TV 7 Albania
-https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8
-#EXTINF:-1 group-title="普通直播",AlbKanale Music TV Ⓢ
-https://albportal.net/albkanalemusic.m3u8
-#EXTINF:-1 group-title="普通直播",Andorra TV
-https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",Net TV
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",C31 Melbourne
-https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8
-#EXTINF:-1 group-title="普通直播",Tirol TV Ⓖ
-https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
-#EXTINF:-1 group-title="普通直播",ORF III Ⓖ
-https://orf3.mdn.ors.at/orf/orf3/qxa/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",W24
-https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",DJ爱难求
+https://vd4.bdstatic.com/mda-mk99haw9m5kp6p5s/default/h264/1636526565199080954/mda-mk99haw9m5kp6p5s.mp4
+#EXTINF:-1 group-title="普通直播",「韩」56
+https://cloud.video.taobao.com//play/u/57349687/p/1/e/6/t/1/240187071401.mp4
+#EXTINF:-1 group-title="普通直播",「中」小凤凤爱情一阵风
+http://vd2.bdstatic.com/mda-jjm7vgq1iahz0zpg/mda-jjm7vgq1iahz0zpg.mp4
 #EXTINF:-1 group-title="普通直播",CCTV-14 少儿
 https://mursor.ottiptv.cc/mcp/cctv14.m3u8?userid=625559087&sign=f043475d911f98614a7647bd0fb56e3a998df836d57b739f650855dcb69ed0c804616a2d5cbc0987bcee0803b15ac89fb63f6ec7737f1150a1b062f4ada769c0c2fd22c1392cf0e4f5c657a70a&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1 group-title="普通直播",延边卫视 [高清1080p]
-https://srs.iyb983.cn:443/video/CYS/index.m3u8
-#EXTINF:-1 group-title="普通直播",明珠台
-http://r.jdshipin.com/ZQ4kN
-#EXTINF:-1 group-title="普通直播",ViuTV
-http://r.jdshipin.com/TcKr2
+#EXTINF:-1 group-title="普通直播",TVB Plus
+http://r.jdshipin.com/Nr5jq
 #EXTINF:-1 group-title="普通直播",HOY TV
-https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+http://r.jdshipin.com/sFw4S
 #EXTINF:-1 group-title="普通直播",有線新聞台
-http://61.10.2.141/live_freedirect/hd110_h.live/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",620 Viaggi & Sapori
-https://amg01821-lovetv-amg01821c25-lg-it-4100.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-travelandtasteitalycc-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 group-title="普通直播",Ananda
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="普通直播",Iqraa TV
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",DD Kashir
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
-#EXTINF:-1 group-title="普通直播",Solo Calcio Italia
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Unsolved Mysteries
-https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="普通直播",Deepto TV
-https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
-#EXTINF:-1 group-title="普通直播",Setanta Sports 2
-http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 group-title="普通直播",Jalsha Bangla BD
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",翡翠台
+http://r.jdshipin.com/qrfbg
+#EXTINF:-1 group-title="普通直播",無綫新聞台
+https://cdn.haititivi.com/website/haitinews/index.m3u8
+#EXTINF:-1 group-title="普通直播",Iqra Bangla.......95
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/live-orgin/iqrabanglatvoffice.stream/chunks.m3u8
+#EXTINF:-1 group-title="普通直播",yrf Music
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Sport Fishing TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8?ads.channel=6600&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&hdnts=st=1783859310~exp=1783880910~acl=!*/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/*!/payload/yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_172.214.44.0_yuppfast_2_channel_76_-1/*~data=yupptvott_5_-1_3b6f5839-0b53-aa06-7a80-023047a6357c_US_172.214.44.0_yuppfast_2_channel_76_-1~hmac=c02c026b0df392793f4751f2aa3d0f00b159373272ba2b767edf0d3b70a729df&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=SPORTS&ads.channel_name=SportFishingTV&ads.language=ENG&ads.user=0
+#EXTINF:-1 group-title="普通直播",Rajdhani
+https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+#EXTINF:-1 group-title="普通直播",BD | SA Tv  (12)
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",AlJazeera TV
+http://line.tv4k.top:80/play/live.php?mac=00:1A:79:A4:9E:A1&stream=373307&extension=ts&play_token=Z4Xs6eTapx
+#EXTINF:-1 group-title="普通直播",IN | News18 Bangla    33
+https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Jago News 24
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",& Tv
+https://drk6xq0vhn.gpcdn.net/hls/and_tv_hd_s6vz2lp9tw5nm3k.m3u8
 #EXTINF:-1 group-title="普通直播",Subin TV KB
 https://stream.galaxyott.live/live/subintv/index.m3u8
 #EXTINF:-1 group-title="普通直播",Asianet Suvarna News KB
@@ -112,18 +94,20 @@ https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 https://stream.ottlive.co.in/newsmarathi/index.m3u8
 #EXTINF:-1 group-title="普通直播",Prudent Media KB
 https://prudentmcdn.rixcast.com/prudentm.m3u8
+#EXTINF:-1 group-title="普通直播",Magic TV
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:-1 group-title="普通直播",靖宇
+http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
+#EXTINF:-1 group-title="普通直播",柳河
+http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
+#EXTINF:-1 group-title="普通直播",汪清
+http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild
 #EXTINF:-1 group-title="普通直播",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
 #EXTINF:-1 group-title="普通直播",辉南新闻
 http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
-#EXTINF:-1 group-title="普通直播",靖宇
-http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
-#EXTINF:-1 group-title="普通直播",人间卫视
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-#EXTINF:-1 group-title="普通直播",桦甸
-http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
-#EXTINF:-1 group-title="普通直播",辉南新闻综合
-http://stream5.jlntv.cn/hn/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 group-title="普通直播",靖宇综合
+http://stream8.jlntv.cn/jytv/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",CCTV-12  [9.76MB/s]
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 group-title="普通直播",北京卫视4K  [6.11MB/s]
@@ -132,72 +116,52 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
 #EXTINF:-1 group-title="普通直播",浙江经济  [7.81MB/s]
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-#EXTINF:-1 group-title="普通直播",春晚2025
-https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
-#EXTINF:-1 group-title="普通直播",CGTN英语
-https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
 #EXTINF:-1 group-title="普通直播",陕西卫视
 http://stream.snrtv.com/sxbc-star-aklqJR.m3u8
 #EXTINF:-1 group-title="普通直播",长沙新闻频道
 http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODA3NDA3MCZ1dWlkPWUzN2MxNDZjM2MxYTRiYjhhMmFiZTRiNDE3YjNmOTM3JnM9MDE4NzhkYjE5NmZhZDZiMjA4ZmE2ODA3NzhlZWJhMGMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/CSXWMPP360.m3u8
 #EXTINF:-1 group-title="普通直播",Good
 https://live.streamingfast.net/osmflivech1.m3u8
-#EXTINF:-1 group-title="普通直播",Praia da Barra
-https://video-auth1.iol.pt/beachcam/aveiro/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Costa de Caparica | CDS SUL | Estática
-https://video-auth1.iol.pt/beachcam/bcdrbernard/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Comedy Central HD (720p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Generations TV (576p)
-https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",T18 (1080p)
-https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
-#EXTINF:-1 group-title="普通直播",IRIB3
-https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Sky Racing 2 (720p)
-https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Willow Sports (1080p)
-https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-#EXTINF:-1 group-title="普通直播",Hunt Fish TV
-https://amg00585-sportstribal-amg00585c3-sportstribal-emea-2177.playouts.now.amagi.tv/playlist/amg00585-sportstribaltvfast-huntfishtv-sportstribalemea/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Xtrem Sports
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0b81a5c-6ab5-48cd-aaa9-f82de4ab5bf9/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",Cricket Gold (1080p)
-https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",CGTN阿语
-https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="普通直播",Figueira da Foz | Buarcos | Estática
+https://video-auth1.iol.pt/beachcam/bcbuarcos/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Costa de Caparica | Praia da Sereia | Morena
+https://video-auth1.iol.pt/beachcam/bcwaikiki/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Teva (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Disney Channel (France) (720p)
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 group-title="普通直播",Strongman (720p)
+https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",PFL
+https://d2w9b8sam7j3zv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5g55ahrn9ajah/v1/pfl_pflmma_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",FIFA+ French (720p)
+https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",CGTN纪录
+https://0472.org/hls/cgtnd.m3u8
 #EXTINF:-1 group-title="普通直播",浙江教科影视
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 group-title="普通直播",电影搞笑喜剧
 http://live.metshop.top/huya/11342423?cdn=alicdn
 #EXTINF:-1 group-title="普通直播",武术频道
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=acc01ec0803499cbf98d61da57c6677c&wsTime=1798059815
-#EXTINF:-1 group-title="普通直播",CCTV5
-https://epg.pw/stream/a07086d0420ac12b7d34e0461250f43bfc467adc0cd59c7cc4121e7d06c26684.m3u8
-#EXTINF:-1 group-title="普通直播",The Weather Channel
-https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
-#EXTINF:-1 group-title="普通直播",Hallmark Movies & More
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 group-title="普通直播",亚洲新闻
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
+#EXTINF:-1 group-title="普通直播",Game Show Network
+https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",NHL Network
+https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",恶魔的糖果（美国恐怖片）
 https://vip1.lz-cdn7.com/20221228/12968_70f6c0d3/index.m3u8
 #EXTINF:-1 group-title="普通直播",🟢 23:00 23/12 🏀 Dubai vs Panathinaikos (Chồn) [hls]
 https://pzhgifbkllliv.vcdn.cloud/1797772940_hd/1797772940_hd@720p.m3u8
 #EXTINF:-1 group-title="普通直播",🟢 00:00 24/12 ⚽ PAOK vs AEL Larissa (BLV RỒNG ĐỎ) [hls]
 https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="普通直播",超精彩武打场景
-https://lunbo.ottiptv.cc/yy/1354936131
-#EXTINF:-1 group-title="普通直播",成龙系列
-https://lunbo.ottiptv.cc/yy/1354888751
-#EXTINF:-1 group-title="普通直播",爆笑诡扯记
-https://lunbo.ottiptv.cc/yy/1354936249
-#EXTINF:-1 group-title="普通直播",深海利剑
-https://lunbo.ottiptv.cc/yy/1382736906
-#EXTINF:-1 group-title="普通直播",YY用户
-https://lunbo.ottiptv.cc/yy/1382745103
-#EXTINF:-1 group-title="普通直播",【靓剑】乐乐陪看
-https://lunbo.ottiptv.cc/yy/1352946111
-#EXTINF:-1 group-title="普通直播",CGTN西语
-https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="普通直播",4K60PSDR-H264-AAC测试
+https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/sdr4kvideo/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",4K60PHLG-HEVC-EAC3测试
+https://cdn.jsdelivr.net/gh/feiyang666999/testvideo/hlg4kvideo/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 group-title="普通直播",西藏卫视
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 group-title="普通直播",Channel U (720p)
@@ -206,12 +170,18 @@ https://cdn.qd.je/163189/chu
 https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 #EXTINF:-1 group-title="普通直播",浙江经济
 https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
-#EXTINF:-1 group-title="普通直播",海外频道·Chine Merveille
-https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
-#EXTINF:-1 group-title="普通直播",楚雄新闻频道
-http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 group-title="普通直播",浙江经济生活
-http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+#EXTINF:-1 group-title="普通直播",CGTN 西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="普通直播",无上师电视
+https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 group-title="普通直播",美丽人生电视
+https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",海外频道·China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 group-title="普通直播",浙江新闻
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 group-title="普通直播",浙江卫视
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 group-title="普通直播",永嘉综合
 http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
 #EXTINF:-1 group-title="普通直播",UMTV(源1)
@@ -228,16 +198,12 @@ https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4
 https://ztnr.rtve.es/ztnr/1694255.m3u8
 #EXTINF:-1 group-title="普通直播",Canal Sur Andalucía
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
-#EXTINF:-1 group-title="普通直播",Cowboy Movie Channel
-https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
-#EXTINF:-1 group-title="普通直播",Goal TV
-https://streams2.sofast.tv/sofastplayout/WiseM3U8_1/master.m3u8
-#EXTINF:-1 group-title="普通直播",OAN
-https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Sony TV HD
-http://premimum.online:80/live/jen12345/jen54321/98854.ts
-#EXTINF:-1 group-title="普通直播",Welcome to PlayZ TV
-https://playztv.pages.dev/promo/master.m3u8
+#EXTINF:-1 group-title="普通直播",Superman - S01E01 - The Bulleteers
+https://archive.org/download/superman_bulleteers/bulleteers.mp4
+#EXTINF:-1 group-title="普通直播",Red Bull TV ES (1080p)
+https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",The General (1926)
+https://archive.org/download/TheGeneral/The_General_512kb.mp4
 #EXTINF:-1 group-title="普通直播",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",PBS Kids
@@ -254,36 +220,40 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 group-title="普通直播",7059 - Alkass SHOOF
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-#EXTINF:-1 group-title="普通直播",Lunastar02
-https://edge-hls.doppiocdn.com/hls/81062033/master/81062033.m3u8
+#EXTINF:-1 group-title="普通直播",Deshi TV (720p)
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",InTravel
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Pardesi TV
+http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="普通直播",Sony TV HD
+http://premimum.online:80/live/jen12345/jen54321/98854.ts
+#EXTINF:-1 group-title="普通直播",Weather SPY
+https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Adventure Earth
+https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Rai Sport Ⓖ
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=358025&output=7&forceUserAgent=rainet/4.0.5
 #EXTINF:-1 group-title="普通直播",Radio Ibiza
 https://str48.fluid.stream/RadioIbizaTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Tele Boario
-https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8
-#EXTINF:-1 group-title="普通直播",Teleromagna
-https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Rai 5 Ⓖ
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=rainet/4.0.5
-#EXTINF:-1 group-title="普通直播",12 Tv Parma
-https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",228 Dark Matter TV Italy
-https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992210&ads.xumo_streamId=99992210&ads.channelId=99992210&ads.csid=lgchannels_it_tricoastdarkmatterit_ssai&ads.channelName=tricoastdarkmatterit_it&ads.xumo_contentName=TriCoastDarkMatterIT&ads.xumo_contentId=3480&ads.xumo_providerName=TriCoastDarkMatterIT&ads.xumo_providerId=3480&ads.content_category=IAB1-5&ads.content_genre=movies&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
-#EXTINF:-1 group-title="普通直播",321 BBC Drama
-https://amg00793-amg00793c41-lg-it-7740.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcdramaitaly-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.coppa=0&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 group-title="普通直播",615 Travelxp
-https://f809b6a316504765b9aacd4bb0a16718.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-it_TravelXP/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",735 GLORY Kickboxing
-https://9ceb6792.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctaXRfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",940 Yu-Gi-Oh
-https://amg01796-fastmedia-amg01796c17-lg-it-7449.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh3it-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 group-title="普通直播",990 CNN Headlines International
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00405-rakutentv-cnnfastlg-rakuten-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads_google_ad_manager_nonce=google_ad_manager_nonce
-#EXTINF:-1 group-title="普通直播",Radio Ibiza TV
-https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/chunklist_w1961450240.m3u8
-#EXTINF:-1 group-title="普通直播",Cinemadame
-https://plaionpictures-cinemadame-1-it.samsung.wurl.tv/3000.m3u8
-#EXTINF:-1 group-title="普通直播",Rete Mia
-https://5db313b643fd8.streamlock.net/rete/rete/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Radio Radio Tv
+https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_22f84390fe1411ed919df3da85a483cc/rewind-14400.m3u8
+#EXTINF:-1 group-title="普通直播",TLT Molise
+https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",632 This Old House
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992425&ads.xumo_streamId=99992425&ads.channelId=99992425&ads.csid=lgchannels_it_thisoldhouseventures_ssai&ads.channelName=thisoldhouseventures_it&ads.xumo_contentName=ThisOldHouseVentures&ads.xumo_contentId=283&ads.xumo_providerName=ThisOldHouseVentures&ads.xumo_providerId=283&ads.content_category=IAB1-7&ads.content_genre=Home%20%26%20Design&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 group-title="普通直播",745 World Billiards TV
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=worldbilliardstv&channel_id=newid_003&mpf=57b62c7c-39af1962-61d8f143&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=db7212dd-0d889b7d-fbfb03c7-7af801d1&ads.live=[CONTENT_LIVE]&ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.us_privacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.deviceModelNumber=[WEBOS_VERSION]
+#EXTINF:-1 group-title="普通直播",960 Stingray Hip Hop
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992428&ads.xumo_streamId=99992428&ads.channelId=99992428&ads.ad_tag_id=15715&ads.csid=lgchannels_it_stingrayhiphop_ssai&ads.channelName=stingrayhiphop_es&ads.xumo_contentName=StingrayHipHop&ads.xumo_contentId=3195&ads.xumo_providerName=StingrayHipHop&ads.xumo_providerId=3195&ads.content_category=IAB1-6&ads.content_genre=music&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads.livestream=0&ads.prodq=1&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
+#EXTINF:-1 group-title="普通直播",999 LG 1 +1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12784&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_it&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]&keep_scte=1
+#EXTINF:-1 group-title="普通直播",RTL 102.5 BRO&SIS
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S75007890/MUGHuxc9dQ3b/playlist_video.m3u8
+#EXTINF:-1 group-title="普通直播",TMC Telemontecarlo
+https://stream10.xdevel.com/video17s975955-2173/stream/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Plus TV Motori
+https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/chunks.m3u8
 #EXTINF:-1 group-title="普通直播",15
 https://d862cp.cdnedge.live/file/avple-images/hls/628f6925531f007e5ba30af3/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",78
@@ -296,14 +266,12 @@ https://d862cp.cdnedge.live/file/avple-images/hls/61a0e77d3006a4603929a38f/playl
 https://47b61.cdnedge.live/file/avple-images/hls/608e46f341c89c0d103057e8/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",3D裸眼-1视觉
 https://vd2.bdstatic.com/mda-kka520dkkf8mrujz/sc/mda-kka520dkkf8mrujz.mp4
-#EXTINF:-1 group-title="普通直播",空姐火狸
-http://lashrim01k.jinkangyl.com/live/cx_387654.flv?wsSecret=1ca4c6c7486b662b31046289bbbee860&wsTime=1798026355
-#EXTINF:-1 group-title="普通直播",激情少妇@
-http://xbo.xn--ypzw80d.com/live/cx_16918.flv?wsSecret=9ffd10cbcfc8ba96ba354733573dcf56&wsTime=1798010476
-#EXTINF:-1 group-title="普通直播",母子同乐@
-http://xbo.xn--ypzw80d.com/live/cx_15604.flv?wsSecret=b675f138073dea338db9585e90045e8e&wsTime=1797853419
+#EXTINF:-1 group-title="普通直播",乱伦刺激生活@
+http://xbo.xn--kcrp02i.com/live/cx_16926.flv?wsSecret=540f866f4d1cd30afe02de92c9dbe594&wsTime=1798010398
 #EXTINF:-1 group-title="普通直播",林间潜伏
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/922b142fef9443218be5eaf44df0b397/1200.m3u8
+#EXTINF:-1 group-title="普通直播",楚雄新闻频道
+http://hwapi.yntv.net/ew265l/848y54.m3u8
 #EXTINF:-1 group-title="普通直播",模特DJ
 http://gcw.bdcdn.shoujiduoduo.com/201805/0247-477.mp4
 #EXTINF:-1 group-title="普通直播",句容党建
@@ -312,26 +280,36 @@ http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 #EXTINF:-1 group-title="普通直播",韩国-Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 group-title="普通直播",春晚2025
+https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
+#EXTINF:-1 group-title="普通直播",620 Viaggi & Sapori
+https://amg01821-lovetv-amg01821c25-lg-it-4100.playouts.now.amagi.tv/playlist/amg01821-lovetvfast-travelandtasteitalycc-lgit/playlist.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.targetad=[TARGETAD_ALLOWED]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]
+#EXTINF:-1 group-title="普通直播",CGTN阿语
+https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="普通直播",735 GLORY Kickboxing
+https://9ceb6792.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctaXRfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",之江纪录
 https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
 #EXTINF:-1 group-title="普通直播",丫丫
 https://lunbo.ottiptv.cc/huya/19077705
-#EXTINF:-1 group-title="普通直播",车载必备DJ《殇雪》《潮湿的心》《酒醉的蝴蝶》《多年以后》
-https://vd3.bdstatic.com/mda-mhve4gb9hi8cstzk/1080p/cae_h264/1630319514896018158/mda-mhve4gb9hi8cstzk.mp4
-#EXTINF:-1 group-title="普通直播",Anhui TV (1080p)
-https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 group-title="普通直播",DJ《心在跳情在烧》
+https://vd4.bdstatic.com/mda-mhwf07t27w3gi1y7/1080p/cae_h264/1630406994590156367/mda-mhwf07t27w3gi1y7.mp4
+#EXTINF:-1 group-title="普通直播",CCTV-1
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 group-title="普通直播",CCTV-4 Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="普通直播",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
-#EXTINF:-1 group-title="普通直播",Vod1179
-https://vod.mycamtv.net/1179.m3u8
-#EXTINF:-1 group-title="普通直播",Vod1494
-https://vod.mycamtv.net/1494.m3u8
-#EXTINF:-1 group-title="普通直播",центральное тв Ru
-http://j6ivg8rq.russtv.net/iptv/8T27RV8PPL5EKE/20090/manifest.m3u8
-#EXTINF:-1 group-title="普通直播",🔵传媒110
-https://10j991.cdnedge.live/file/avple-asserts/hls/6368ee7a1fc86e238f688289/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",Vod1130
-https://vod.mycamtv.net/1130.m3u8
+#EXTINF:-1 group-title="普通直播",Vod2114
+https://vod.mycamtv.net/2114.m3u8
+#EXTINF:-1 group-title="普通直播",03
+https://zo392.cdnedge.live/file/avple-images/hls/628f85bd531f007e5ba30b01/playlist.m3u8
+#EXTINF:-1 group-title="普通直播",Vod2947
+https://vod.mycamtv.net/2947.m3u8
+#EXTINF:-1 group-title="普通直播",MILF
+http://live.redtraffic.xyz:80/milf.m3u8
+#EXTINF:-1 group-title="普通直播",Vod1017
+https://vod.mycamtv.net/1017.m3u8
 #EXTINF:-1 group-title="普通直播",CCTV-9
 https://live-play-hls.cctvnews.cctv.com/CCTVChannel/channel_cctv9_mhd.m3u8?auth_key=1798068600-1-bb90ee4990b8fdb07b8a6bbf64c0c0508aabc80438034a81d6a9df34fd9409a8-721df83ea7453dfae2e2233ab2a3c4a3
 #EXTINF:-1 group-title="普通直播",CCTV-10
@@ -352,18 +330,18 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-sam
 https://bloomberg.com/media-manifest/streams/asia-event.m3u8
 #EXTINF:-1 group-title="普通直播",Shop Channel
 https://stream3.shopch.jp/HLS/master.m3u8
-#EXTINF:-1 group-title="普通直播",电影刘德华
-http://live.metshop.top/huya/11342424?cdn=alicdn
-#EXTINF:-1 group-title="普通直播",新昌生活
-http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-#EXTINF:-1 group-title="普通直播",滨海新闻综合
-http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",龙游生活娱乐
-https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
-#EXTINF:-1 group-title="普通直播",松阳综合
-http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8
-#EXTINF:-1 group-title="普通直播",神雕侠侣
-http://live.metshop.top/yy/1351762426
+#EXTINF:-1 group-title="普通直播",canal b fr HD
+https://canalb-f.vedge.infomaniak.com/livecast/ik:canalb-f/manifest.m3u8
+#EXTINF:-1 group-title="普通直播",Generations TV HD
+https://generation-tv.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+#EXTINF:-1 group-title="普通直播",ETV GUADELOUPE HD
+https://etvgp.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
+#EXTINF:-1 group-title="普通直播",Espace TV Ghana
+https://espacetv.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
+#EXTINF:-1 group-title="普通直播",西藏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+#EXTINF:-1 group-title="普通直播",东森财经新闻
+http://4gtv.cnlive.club/channel/57ce2e74/index.m3u8?q=1782639885837
 #EXTINF:-1 group-title="普通直播",漫画解说
 https://www.goodiptv.club/douyu/5907076
 #EXTINF:-1 group-title="普通直播",不吃香菜丫丫
@@ -400,35 +378,25 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 group-title="普通直播",WXTV (480p)
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 group-title="普通直播",Radio 3i (720p)
-https://vstream-cdn.ch/hls/radio3i.m3u8
-#EXTINF:-1 group-title="普通直播",30A TV Classic Movies (720p)
-https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
-#EXTINF:-1 group-title="普通直播",RT DE (1080p) [Not 24/7]
-https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
-#EXTINF:-1 group-title="普通直播",鄂东老男孩
-https://lunbo.ottiptv.cc/douyu/8837707
-#EXTINF:-1 group-title="普通直播",老电影故事
-https://lunbo.ottiptv.cc/douyu/9167273
-#EXTINF:-1 group-title="普通直播",Red袖袖
-https://lunbo.ottiptv.cc/douyu/9645396
-#EXTINF:-1 group-title="普通直播",9iota
-https://lunbo.ottiptv.cc/douyu/8881729
-#EXTINF:-1 group-title="普通直播",大熊观影
-https://lunbo.ottiptv.cc/douyu/8851140
-#EXTINF:-1 group-title="普通直播",星君说电影
-https://lunbo.ottiptv.cc/douyu/8014467
-#EXTINF:-1 group-title="普通直播",GTC News (1080p)
-https://gtc.ottlive.co.in/gtcnews/index.m3u8
-#EXTINF:-1 group-title="普通直播",Africanews French (720p)
-https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
-#EXTINF:-1 group-title="普通直播",寞尛北
-https://lunbo.ottiptv.cc/huya/11602076
-#EXTINF:-1 group-title="普通直播",静谧小稻草
-https://lunbo.ottiptv.cc/huya/30307160
-#EXTINF:-1 group-title="普通直播",车速高开
-https://lunbo.ottiptv.cc/huya/20985850
-#EXTINF:-1 group-title="普通直播",亮哥讲电影
-https://lunbo.ottiptv.cc/huya/16144175
-#EXTINF:-1 group-title="普通直播",赛文777
-https://lunbo.ottiptv.cc/huya/21059607
+#EXTINF:-1 group-title="普通直播",OSN Movies Action (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 group-title="普通直播",TVRI Jambi (720p) [Not 24/7]
+https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
+#EXTINF:-1 group-title="普通直播",Mirame TV (1080p)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13696&live=1
+#EXTINF:-1 group-title="普通直播",Akhon Kolkata (478p)
+https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
+#EXTINF:-1 group-title="普通直播",Channel8 (720p)
+https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
+#EXTINF:-1 group-title="普通直播",小虎牙-95tgIDoBHS
+https://lunbo.ottiptv.cc/huya/23863787
+#EXTINF:-1 group-title="普通直播",敏敏软香肉
+https://lunbo.ottiptv.cc/huya/31292911
+#EXTINF:-1 group-title="普通直播",荒野求生影探
+https://lunbo.ottiptv.cc/huya/28556708
+#EXTINF:-1 group-title="普通直播",沙雕剧情梗中梗
+https://lunbo.ottiptv.cc/huya/24648646
+#EXTINF:-1 group-title="普通直播",舍前棕
+https://lunbo.ottiptv.cc/huya/26355844
+#EXTINF:-1 group-title="普通直播",以仁皇岭
+https://lunbo.ottiptv.cc/huya/29465871

@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "pocket_d8ca5d405c0162cc",
-      "name": "红牛",
+      "name": "红牛资源站",
       "type": 1,
       "api": "http://hongniuzy2.com/api.php/provide/vod",
       "searchable": 1,
