@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_3c340030770c0794",
+      "name": "索尼资源",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  ]
+}
