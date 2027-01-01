@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "pocket_33acd950f0a70742",
+      "name": "非凡影视",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/from/ffm3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ]
+}
